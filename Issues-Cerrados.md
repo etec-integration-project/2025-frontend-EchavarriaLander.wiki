@@ -1,5 +1,15 @@
 # Issues Cerrados
 
+## #9: Hot Reload e Implementaciones con API
+**Creado:** 2025-06-03T14:42:22+00:00
+**Cerrado:** 2025-06-03T14:54:10+00:00
+
+**Labels:** enhancement
+
+
+
+---
+
 ## #1: Documentación Automática
 **Creado:** 2025-04-24T12:27:32+00:00
 **Cerrado:** 2025-05-05T12:29:46+00:00
